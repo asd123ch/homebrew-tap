@@ -1,6 +1,6 @@
 cask "rdp123" do
-  version "0.7.8"
-  sha256 "e9d8dbf7424ef6734a2b14aad649dceeaa42ce42d8b775524f93346bde87ea4d"
+  version "0.7.9"
+  sha256 "d107841147b6b918e2d132d1bd9e87837b1bd8025249ee332442c3a24d048742"
 
   url "https://github.com/asd123ch/rdp123/releases/download/v#{version}/RDP123-#{version}.dmg"
   name "RDP123"
