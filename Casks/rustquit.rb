@@ -1,6 +1,6 @@
 cask "rustquit" do
-  version "0.5.1"
-  sha256 "797a627af49d3a29ecd4ccc7d3658bbde78ac50dd72350aeab14e69bc2fc53f3"
+  version "0.5.2"
+  sha256 "a3c6a3de0fce0e082677465af8eb8d57e2f00e7f883e8c531bdfe20d0397c66d"
 
   url "https://github.com/asd123ch/rustquit/releases/download/v#{version}/RustQuit-#{version}.dmg"
   name "RustQuit"
